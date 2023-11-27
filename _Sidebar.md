@@ -1,6 +1,7 @@
   * [Home](./Home)
   * [Global](./Global)
     * [Cross‐Platform Apps](./Global_Cross‐Platform-Apps)
+    * [Edge](./Global_Edge)
     * [Fonts](./Global_Fonts)
 
 

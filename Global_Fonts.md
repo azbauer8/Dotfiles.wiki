@@ -1,5 +1,3 @@
-# Fonts
-
 ## Monospace
 
 Who says monospace fonts can’t be fun?
