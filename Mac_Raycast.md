@@ -13,7 +13,6 @@ Advanced > Pop to Root Search: Immediately
 - Kill Process
 - Git Repos
 - Notion
-- Raindrop.io
 - Terminal Finder
 - Visual Studio Code
 - Microsoft Edge
