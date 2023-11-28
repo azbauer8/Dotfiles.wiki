@@ -1,5 +1,5 @@
 Browser: [Microsoft Edge](https://www.microsoft.com/en-us/edge/download)
-- [Config](./wiki/Global_Edge)
+- [Config](.Global_Edge)
 
 Email: [Shortwave](https://www.shortwave.com/)
 
