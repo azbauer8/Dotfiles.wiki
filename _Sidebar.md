@@ -1,5 +1,4 @@
 - [Home](./Home)
-    - [Config](./Global_Edge)
 - [Global](./Global)
   - [Cross‐Platform Apps](./Global_Cross‐Platform-Apps)
   - [Edge](./Global_Edge)
