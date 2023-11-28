@@ -1,24 +1,26 @@
+Nearly all the apps, settings, and config files I've set up on my Mac
+
 ## Installed Apps
 
 ### General
 
-| App                                                             | Settings                   | Notes                                                                                                                                                                                                          |
-| --------------------------------------------------------------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Microsoft Edge](https://www.microsoft.com/en-us/edge/download) | [Config](./Global_Edge)    | Most reliable cross-platform browser I've found. Also best vertical tab integration.                                                                                                                           |
-| [Shortwave](https://www.shortwave.com/)                         |                            | Fast gmail client                                                                                                                                                                                              |
-| [Notion](https://Notion.so)                                     |                            | Very customizable note-taker. It works how my brain works. Also very fast sync and also free..                                                                                                                 |
-| [Typora](https://typora.io)                                     |                            | Using [Gitbook Slate](https://github.com/h16nning/typora-gitbook-theme) theme, tweaked css with Fira Sans as sans-serif font and JetBrains Mono as monospace font, and changed background color of code blocks |
-| [Raycast](https://www.raycast.com/)                             | [Config](./Global_Raycast) | Spotlight search on steroids with tons of extensions                                                                                                                                                           |
-| [Bitwarden](https://bitwarden.com/)                             |                            | Reliable cross-platform password manager                                                                                                                                                                       |
-| [Discord](https://discord.gg)                                   |                            | Using BetterDiscord with [Solana](https://github.com/maenDisease/Solana) theme                                                                                                                                 |
+| App                                                             | Settings                | Notes                                                                                                                                                                                                          |
+| --------------------------------------------------------------- | ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Microsoft Edge](https://www.microsoft.com/en-us/edge/download) | [Config](./Global_Edge) | Most reliable cross-platform browser I've found. Also best vertical tab integration.                                                                                                                           |
+| [Shortwave](https://www.shortwave.com/)                         |                         | Fast gmail client                                                                                                                                                                                              |
+| [Notion](https://Notion.so)                                     |                         | Very customizable note-taker. It works how my brain works. Also very fast sync and also free..                                                                                                                 |
+| [Typora](https://typora.io)                                     |                         | Using [Gitbook Slate](https://github.com/h16nning/typora-gitbook-theme) theme, tweaked css with Fira Sans as sans-serif font and JetBrains Mono as monospace font, and changed background color of code blocks |
+| [Raycast](https://www.raycast.com/)                             | [Config](./Mac_Raycast) | Spotlight search on steroids with tons of extensions                                                                                                                                                           |
+| [Bitwarden](https://bitwarden.com/)                             |                         | Reliable cross-platform password manager                                                                                                                                                                       |
+| [Discord](https://discord.gg)                                   |                         | Using BetterDiscord with [Solana](https://github.com/maenDisease/Solana) theme                                                                                                                                 |
 
 ### Coding
 
-| App                                                  | Settings            |
-| ---------------------------------------------------- | ------------------- |
-| [Visual Studio Code](https://code.visualstudio.com/) | [Config](./Global)  |
-| [iTerm2](https://iterm2.com/)                        | [Config](./Mac_CLI) |
-| [GitHub Desktop](https://desktop.github.com/)        |                     |
+| App                                                  | Settings                               |
+| ---------------------------------------------------- | -------------------------------------- |
+| [Visual Studio Code](https://code.visualstudio.com/) | [Config](./Global_Cross-Platform-Apps) |
+| [iTerm2](https://iterm2.com/)                        | [Config](./Mac_CLI)                    |
+| [GitHub Desktop](https://desktop.github.com/)        |                                        |
 
 ### Window Management
 
