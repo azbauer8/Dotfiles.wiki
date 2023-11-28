@@ -5,7 +5,8 @@ Email: [Shortwave](https://www.shortwave.com/)
 Notes: [Notion](https://notion.so/)
 
 - [Typora](https://typora.io/) for individual md files like this one right here
-  - Using [Gitbook Slate Theme](https://github.com/azbauer8/Dotfiles/tree/main/Global/Typora)
+  
+    - Using [Gitbook Slate Theme](https://github.com/azbauer8/Dotfiles/tree/main/Global/Typora)
 
 Music: [Apple Music](https://music.apple.com/)
 
