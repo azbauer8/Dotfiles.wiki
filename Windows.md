@@ -62,13 +62,11 @@ Pointer speed: 6/11
 
 Pointer precision enabled
 
-#### MX Ergo
-
-Pointer speed: 60%
-
 #### Basilisk Pro
 
-DPI: 900
+DPI: 2400
+
+Clutch bound to Alt key
 
 ### Multitasking
 
